@@ -81,3 +81,23 @@ TypeDefinition bar = assembly.MainModule.GetType("Bar");
 MethodDefinition[] foos1 = bar.MatchMethod("Foo", typeof(string));   // Returns Foo(string foo1, bool foo2) and Foo(string foo1, int foo2)
 MethodDefinition[] foos2 = bar.MatchMethod("Foo", typeof(int));      // Returns Foo(int foo1, string foo2)
 ```
+
+# Field searching
+Cecil.Inject provides a very small helper to search for member fields. The signature is as follows:
+
+```csharp
+FieldDefinition GetField(string memberName);
+```
+
+The method merely returns the first field it finds that matches the provided name.
+
+As an example, consider a type `Bar` that has a field `int foo` (the accessibility does not matter). The method can be then used as follows
+
+```csharp
+AssemblyDefinition assembly;
+// ... assembly is loaded into memory
+
+TypeDefinition bar = assembly.MainModule.GetType("Bar");
+
+FieldDefinition foo = bar.GetField("foo");
+```
