@@ -5,6 +5,6 @@ Word (synonyms in parentheses)  | Definition
 ------------- | -------------
 **injection** (method injection)  | The process of inserting a call to a static method into another method.
 **injector** | An instance of `InjectionDefinition` that performs the injection.
-**injection target** (hook target) | A method (or a class) that is being injected into.
+**injection target** (target, hook target) | A method (or a class) that is being injected into.
 **injection method** (hook, hook method)  | A static method that will be called by the injection target.
 **method redirection** | A special injection in which the injection method can replace the target method's return value or prevent the target's code from executing.
