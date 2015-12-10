@@ -1,7 +1,7 @@
 # Glossary
 The purpose of this page is to introduce the main definitions used and discussed in the documentation of Cecil.Inject.
 
-Word (alternatives)  | Definition
+Word (synonyms in parentheses)  | Definition
 ------------- | -------------
 **injection** (method injection)  | The process of inserting a call to a static method into another method.
 **injector** | An instance of `InjectionDefinition` that performs the injection.
