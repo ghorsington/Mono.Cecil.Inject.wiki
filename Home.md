@@ -2,8 +2,10 @@
 
 Mono.Cecil.Inject (hereafter just Cecil.Inject) is an extension library to Mono.Cecil that provides additional methods to search and manipulate methods, fields and classes. The method signatures and class hierarchy was made to mimic that of both Mono.Cecil and System.Reflection to provide a familiar and a robust API.
 
-## About this wiki and documentation
-Currently this wiki is WIP: the full documentation is being written. Until then you can use the documentation found within the library. In addition, if you know how to use ReiPatcherPlus, you can read the migration guide to grasp the added functionality of Cecil.Inject
+You can find documentation here:
+
+### [Documentation](http://denikson.github.io/Mono.Cecil.Inject/)
+In addition, if you know how to use ReiPatcherPlus, you can read the migration guide to grasp the added functionality of Cecil.Inject
 
 ## Features
 The methods and functionality provided by Cecil.Inject can be summarised as follows
