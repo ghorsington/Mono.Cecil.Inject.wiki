@@ -4,6 +4,7 @@ Mono.Cecil.Inject (hereafter just Cecil.Inject) is an extension library to Mono.
 
 You can find documentation here:
 
+### [Download the latest version](https://github.com/denikson/Mono.Cecil.Inject/releases)
 ### [Documentation](http://denikson.github.io/Mono.Cecil.Inject/)
 In addition, if you know how to use ReiPatcherPlus, you can read the migration guide to grasp the added functionality of Cecil.Inject
 
